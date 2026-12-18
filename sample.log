@@ -1,0 +1,10 @@
+Dec 9 10:01:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 401 ssh2
+Dec 9 10:02:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 402 ssh2
+Dec 9 10:03:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 403 ssh2
+Dec 9 10:04:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 404 ssh2
+Dec 9 10:05:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 405 ssh2
+Dec 9 10:06:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 406 ssh2
+Dec 9 10:07:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 407 ssh2
+Dec 9 10:08:11 kali sshd[1200]: Failed password for invalid user admin from 192.168.1.50 port 408 ssh2
+Dec 9 10:15:01 kali sshd[1300]: Failed password for root from 10.0.0.7 port 5555 ssh2
+Dec 9 10:16:42: sshd1301]: Accepted password for kali from 192.168.1.20 port 5556 ssh2
